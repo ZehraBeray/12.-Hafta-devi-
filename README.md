@@ -1,1 +1,1 @@
-# 12.-Hafta-devi-
+# 12.-Hafta-odevi-
